@@ -15,24 +15,15 @@
 #
 
 PRODUCT_MAKEFILES := \
-        $(LOCAL_DIR)/PX30_Android12/PX30_Android12.mk \
-        $(LOCAL_DIR)/rk3326_pie/rk3326_pie.mk \
-        $(LOCAL_DIR)/rk3326_q/rk3326_q.mk \
-        $(LOCAL_DIR)/rk3326_sgo/rk3326_sgo.mk \
-        $(LOCAL_DIR)/rk3326_r/rk3326_r.mk \
-        $(LOCAL_DIR)/rk3326_s/rk3326_s.mk \
+        $(LOCAL_DIR)/PX30_t/PX30_t.mk \
+        $(LOCAL_DIR)/rk3326_tgo/rk3326_tgo.mk \
+        $(LOCAL_DIR)/rk3326_t/rk3326_t.mk
 
 COMMON_LUNCH_CHOICES := \
-    rk3326_pie-userdebug \
-    rk3326_pie-user \
-    PX30_Android12-userdebug \
-    PX30_Android12-user \
-    rk3326_q-userdebug \
-    rk3326_q-user \
-    rk3326_sgo-userdebug \
-    rk3326_sgo-user \
-    rk3326_r-userdebug \
-    rk3326_r-user \
-    rk3326_s-userdebug \
-    rk3326_s-user \
+    PX30_t-userdebug \
+    PX30_t-user \
+    rk3326_tgo-userdebug \
+    rk3326_tgo-user \
+    rk3326_t-userdebug \
+    rk3326_t-user
 
