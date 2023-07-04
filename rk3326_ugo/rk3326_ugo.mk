@@ -19,23 +19,19 @@ PRODUCT_SHIPPING_API_LEVEL := 33
 PRODUCT_DTBO_TEMPLATE := $(LOCAL_PATH)/dt-overlay.in
 
 include device/rockchip/common/build/rockchip/DynamicPartitions.mk
-include device/rockchip/rk3326/rk3326_t/BoardConfig.mk
+include device/rockchip/rk3326/rk3326_ugo/BoardConfig.mk
 include device/rockchip/common/BoardConfig.mk
 $(call inherit-product, device/rockchip/rk3326/device-common.mk)
 $(call inherit-product, device/rockchip/common/device.mk)
-$(call inherit-product, frameworks/native/build/tablet-10in-xhdpi-2048-dalvik-heap.mk)
-
-DEVICE_PACKAGE_OVERLAYS += $(LOCAL_PATH)/../overlay
 
 PRODUCT_CHARACTERISTICS := tablet
 
-PRODUCT_NAME := rk3326_t
-PRODUCT_DEVICE := rk3326_t
+PRODUCT_NAME := rk3326_ugo
+PRODUCT_DEVICE := rk3326_ugo
 PRODUCT_BRAND := rockchip
-PRODUCT_MODEL := rk3326_t
+PRODUCT_MODEL := rk3326_ugo
 PRODUCT_MANUFACTURER := rockchip
-PRODUCT_AAPT_PREF_CONFIG := hdpi
-#
+PRODUCT_AAPT_PREF_CONFIG := mdpi
+
 ## add Rockchip properties
-#
-PRODUCT_PROPERTY_OVERRIDES += ro.sf.lcd_density=240
+PRODUCT_PROPERTY_OVERRIDES += ro.sf.lcd_density=160

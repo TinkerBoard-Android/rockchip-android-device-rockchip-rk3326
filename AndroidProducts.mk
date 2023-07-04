@@ -15,15 +15,15 @@
 #
 
 PRODUCT_MAKEFILES := \
-        $(LOCAL_DIR)/PX30_t/PX30_t.mk \
-        $(LOCAL_DIR)/rk3326_tgo/rk3326_tgo.mk \
-        $(LOCAL_DIR)/rk3326_t/rk3326_t.mk
+        $(LOCAL_DIR)/PX30_u/PX30_u.mk \
+        $(LOCAL_DIR)/rk3326_ugo/rk3326_ugo.mk \
+        $(LOCAL_DIR)/rk3326_u/rk3326_u.mk
 
 COMMON_LUNCH_CHOICES := \
-    PX30_t-userdebug \
-    PX30_t-user \
-    rk3326_tgo-userdebug \
-    rk3326_tgo-user \
-    rk3326_t-userdebug \
-    rk3326_t-user
+    PX30_u-userdebug \
+    PX30_u-user \
+    rk3326_ugo-userdebug \
+    rk3326_ugo-user \
+    rk3326_u-userdebug \
+    rk3326_u-user
 
