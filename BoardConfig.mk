@@ -72,8 +72,6 @@ endif
 
 ENABLE_CPUSETS := true
 
-PRODUCT_KERNEL_VERSION := 5.10
-
 # Enable Dex compile opt as default
 WITH_DEXPREOPT := true
 
