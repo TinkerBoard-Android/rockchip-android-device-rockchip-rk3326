@@ -11,4 +11,4 @@ genfscon sysfs /devices/platform/ff380000.dwmmc/mmc_host/mmc1/mmc1:0001/mmc1:000
 genfscon sysfs /devices/platform/ff440000.hevc/wakeup   u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/ff442000.vepu/wakeup   u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/ff442400.vdpu/wakeup   u:object_r:sysfs_wakeup:s0
-#genfscon sysfs /devices/platform/rk-headset/extcon      u:object_r:sysfs_extcon:s0
+genfscon sysfs /devices/platform/rk817-sound/extcon  u:object_r:sysfs_extcon:s0
