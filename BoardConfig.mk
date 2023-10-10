@@ -17,7 +17,7 @@
 # Use the non-open-source parts, if they're present
 CURRENT_SDK_VERSION := RK3326_ANDROID10.0_MID_V1.0
 
-PRODUCT_UBOOT_CONFIG ?= rk3326
+PRODUCT_UBOOT_CONFIG ?= rk3326_defconfig
 PRODUCT_KERNEL_ARCH ?= arm64
 PRODUCT_KERNEL_DTS ?= rk3326-863-lp3-v10-rkisp1
 PRODUCT_KERNEL_CONFIG += rk3326.config
@@ -109,9 +109,6 @@ ALLOW_MISSING_DEPENDENCIES=true
 
 #for usb camera
 BOARD_CAMERA_SUPPORT_EXT := true
-
-# Config GO Optimization
-BUILD_WITH_GO_OPT := true
 
 #Config omx to support codec type.
 BOARD_SUPPORT_VP9 := false
