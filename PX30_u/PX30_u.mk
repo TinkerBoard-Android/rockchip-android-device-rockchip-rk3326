@@ -47,5 +47,3 @@ DONT_UNCOMPRESS_PRIV_APPS_DEXS := true
 PRODUCT_PROPERTY_OVERRIDES += ro.sf.lcd_density=240
 # Reduces GC frequency of foreground apps by 50%
 PRODUCT_PROPERTY_OVERRIDES += dalvik.vm.foreground-heap-growth-multiplier=2.0
-# set zygote
-PRODUCT_DEFAULT_PROPERTY_OVERRIDES += ro.zygote=zygote32
