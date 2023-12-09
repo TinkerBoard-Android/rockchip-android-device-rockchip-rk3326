@@ -14,7 +14,7 @@
 # limitations under the License.
 #
 BUILD_WITH_GO_OPT := false
-BOARD_BUILD_GKI := true
+BOARD_BUILD_GKI := false
 TARGET_ARCH := arm
 TARGET_ARCH_VARIANT := armv8-a
 TARGET_CPU_ABI := armeabi-v7a
@@ -23,8 +23,8 @@ TARGET_CPU_VARIANT := generic
 TARGET_CPU_VARIANT_RUNTIME := cortex-a53
 TARGET_CPU_SMP := true
 
-PRODUCT_KERNEL_DTS := rk3326-evb-lp3-v10-avb
-
+PRODUCT_KERNEL_DTS := rk3326-evb-lp3-v11-avb
+PRODUCT_UBOOT_CONFIG ?= rk3326_defconfig
 
 # Allow deprecated BUILD_ module types to get DDK building
 BUILD_BROKEN_USES_BUILD_COPY_HEADERS := true

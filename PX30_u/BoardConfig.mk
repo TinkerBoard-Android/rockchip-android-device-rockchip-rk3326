@@ -22,7 +22,7 @@ TARGET_CPU_ABI2 := armeabi
 TARGET_CPU_VARIANT := cortex-a53
 TARGET_CPU_SMP := true
 
-PRODUCT_UBOOT_CONFIG := px30_defconfig
+PRODUCT_UBOOT_CONFIG ?= px30_defconfig
 PRODUCT_KERNEL_DTS := px30-mini-evb-ddr3-v11-avb
 BOARD_HS_ETHERNET := true
 BOARD_CAMERA_SUPPORT_EXT := true
