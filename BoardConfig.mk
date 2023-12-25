@@ -17,6 +17,10 @@
 # Use the non-open-source parts, if they're present
 CURRENT_SDK_VERSION := RK3326_ANDROID10.0_MID_V1.0
 
+# RK3326 freezes on Android 14 + Linux 6.1, here set to 34 U,
+# From now on, this property should never be changed.
+BOARD_SHIPPING_API_LEVEL := 34
+
 PRODUCT_KERNEL_ARCH ?= arm64
 PRODUCT_KERNEL_DTS ?= rk3326-863-lp3-v10-rkisp1
 PRODUCT_KERNEL_CONFIG += rk3326.config
