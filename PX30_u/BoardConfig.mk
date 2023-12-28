@@ -13,6 +13,7 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 #
+include device/rockchip/rk3326/BoardConfig.mk
 #BUILD_WITH_GO_OPT := true
 BOARD_BUILD_GKI := false
 
@@ -35,4 +36,3 @@ DEVICE_IS_64BIT_ONLY := true
 PRODUCT_KERNEL_DTS := px30-mini-evb-ddr3-v11-avb
 BOARD_HS_ETHERNET := true
 BOARD_CAMERA_SUPPORT_EXT := true
-include device/rockchip/rk3326/BoardConfig.mk
