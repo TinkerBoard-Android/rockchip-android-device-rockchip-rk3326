@@ -17,12 +17,13 @@
 # First lunching is U, api_level is 34
 PRODUCT_SHIPPING_API_LEVEL := 34
 PRODUCT_DTBO_TEMPLATE := $(LOCAL_PATH)/dt-overlay.in
-
+BOARD_BUILD_GKI := false
 include device/rockchip/common/build/rockchip/DynamicPartitions.mk
 include device/rockchip/rk3326/PX30_u/BoardConfig.mk
 include device/rockchip/common/BoardConfig.mk
 $(call inherit-product, device/rockchip/rk3326/device-common.mk)
 $(call inherit-product, device/rockchip/common/device.mk)
+$(call inherit-product, frameworks/native/build/tablet-10in-xhdpi-2048-dalvik-heap.mk)
 
 DEVICE_PACKAGE_OVERLAYS += $(LOCAL_PATH)/overlay
 
@@ -34,16 +35,7 @@ PRODUCT_BRAND := rockchip
 PRODUCT_MODEL := PX30_u
 PRODUCT_MANUFACTURER := rockchip
 PRODUCT_AAPT_PREF_CONFIG := hdpi
-
-# Enable DM file preopting to reduce first boot time
-PRODUCT_DEX_PREOPT_GENERATE_DM_FILES := true
-PRODUCT_DEX_PREOPT_DEFAULT_COMPILER_FILTER := verify
-
-# Save space for Go-device
-DONT_UNCOMPRESS_PRIV_APPS_DEXS := true
 #
 ## add Rockchip properties
 #
 PRODUCT_PROPERTY_OVERRIDES += ro.sf.lcd_density=240
-# Reduces GC frequency of foreground apps by 50%
-PRODUCT_PROPERTY_OVERRIDES += dalvik.vm.foreground-heap-growth-multiplier=2.0
