@@ -17,6 +17,8 @@ include device/rockchip/rk3326/BoardConfig.mk
 #BUILD_WITH_GO_OPT := true
 BOARD_BUILD_GKI := true
 
+TARGET_BOARD_CPU := PX30
+
 TARGET_ARCH := arm64
 TARGET_ARCH_VARIANT := armv8-a
 TARGET_CPU_ABI := arm64-v8a

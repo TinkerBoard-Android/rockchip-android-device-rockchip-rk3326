@@ -14,9 +14,6 @@
 # limitations under the License.
 #
 
-# Set system properties identifying the chipset
-PRODUCT_VENDOR_PROPERTIES += ro.soc.model=RK3326
-
 # GPU profile
 PRODUCT_VENDOR_PROPERTIES += graphics.gpu.profiler.support=true
 
