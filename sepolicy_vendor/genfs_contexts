@@ -15,3 +15,6 @@ genfscon sysfs /devices/platform/rk817-sound/extcon  u:object_r:sysfs_extcon:s0
 
 genfscon sysfs /devices/platform/ff180000.i2c/i2c-0/0-0020/rk808-rtc/rtc/rtc0/alarmtimer.0.auto/wakeup u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/ff480000.rk_rga/wakeup u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/ff390000.dwmmc                                                     u:object_r:sysfs_mmc:s0
+genfscon sysfs /devices/platform/ff3b0000.nandc                                                     u:object_r:sysfs_mmc:s0
+
