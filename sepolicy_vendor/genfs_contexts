@@ -17,3 +17,13 @@ genfscon sysfs /devices/platform/ff480000.rk_rga/wakeup u:object_r:sysfs_wakeup:
 genfscon sysfs /devices/platform/ff390000.dwmmc                                                     u:object_r:sysfs_mmc:s0
 genfscon sysfs /devices/platform/ff3b0000.nandc                                                     u:object_r:sysfs_mmc:s0
 genfscon sysfs /devices/platform/ff360000.ethernet/net   u:object_r:sysfs_net:s0
+genfscon sysfs /devices/platform/ff2c0000.syscon/ff2c0000.syscon:usb2phy@100/extcon     u:object_r:sysfs_extcon:s0
+genfscon sysfs /devices/platform/ff2c0000.syscon/ff2c0000.syscon:usb2phy@100/uevent     u:object_r:sysfs_extcon:s0
+genfscon sysfs /devices/platform/ff380000.dwmmc/mmc_host/mmc1   u:object_r:sysfs_mmc:s0
+genfscon sysfs /devices/platform/ff380000.dwmmc/mmc_host/mmc1/mmc1:0001/mmc1:0001:2/wakeup      u:object_r:sysfs_wakeup:s0
+
+genfscon sysfs /devices/platform/ff180000.i2c/i2c-0/0-0020/rk817-battery/power_supply/battery/wakeup1   u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/ff180000.i2c/i2c-0/0-0020/rk817-battery/wakeup u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/ff180000.i2c/i2c-0/0-0020/rk817-charger/power_supply/ac/wakeup4        u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/ff180000.i2c/i2c-0/0-0020/rk817-charger/power_supply/usb/wakeup3       u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/ff380000.dwmmc/mmc_host/mmc1/mmc1:0001/mmc1:0001:2/net/p2p-wlan0-0     u:object_r:sysfs_net:s0
