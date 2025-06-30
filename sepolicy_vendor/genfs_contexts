@@ -27,3 +27,7 @@ genfscon sysfs /devices/platform/ff180000.i2c/i2c-0/0-0020/rk817-battery/wakeup 
 genfscon sysfs /devices/platform/ff180000.i2c/i2c-0/0-0020/rk817-charger/power_supply/ac/wakeup4        u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/ff180000.i2c/i2c-0/0-0020/rk817-charger/power_supply/usb/wakeup3       u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/ff380000.dwmmc/mmc_host/mmc1/mmc1:0001/mmc1:0001:2/net/p2p-wlan0-0     u:object_r:sysfs_net:s0
+genfscon sysfs /devices/platform/ff400000.gpu/private_gpu_mem   u:object_r:sysfs_gpu:s0
+genfscon sysfs /devices/platform/ff400000.gpu/total_gpu_mem     u:object_r:sysfs_gpu:s0
+genfscon sysfs /devices/platform/ff400000.gpu/gpuinfo           u:object_r:sysfs_gpu:s0
+genfscon sysfs /devices/platform/ff400000.gpu/kprcs             u:object_r:sysfs_gpu:s0
