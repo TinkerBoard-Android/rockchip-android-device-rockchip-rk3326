@@ -36,7 +36,6 @@ endif
 
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/init.recovery.rk30board.rc:recovery/root/init.recovery.rk30board.rc \
-    vendor/rockchip/common/bin/$(TARGET_ARCH)/busybox:recovery/root/sbin/busybox \
 
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/init.rk3326.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.rk3326.rc \
